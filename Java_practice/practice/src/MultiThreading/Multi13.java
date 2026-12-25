@@ -26,7 +26,7 @@ public class Multi13 {
 		Future<Integer> f1=ex.submit(c1);
 		Future<Integer> f2=ex.submit(c2);
 		
-		System.out.println(f1.get(10, TimeUnit.SECONDS));
+		System.out.println(f1.get(15, TimeUnit.SECONDS));
 		System.out.println(f2.get(5, TimeUnit.SECONDS));
 		
 		
